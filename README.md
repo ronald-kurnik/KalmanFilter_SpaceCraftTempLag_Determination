@@ -5,6 +5,9 @@ This repository demonstrates a practical Kalman filter that fuses two temperatur
 
 The process model is based on radiation heat transfer (no convection). Outliers are rejected with innovation gating, and a residual lag state is estimated only when the temperature is changing enough for the lag to be observable.
 
+![KalmanFilterCruise](KalmanFilterCruise.png)
+![KalmanFilterReentry](KalmanFilterReentry.png)
+
 ---
 
 ## Physical Model
